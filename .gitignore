@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*.csv
+
+# Trained models
+models/*.joblib
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
